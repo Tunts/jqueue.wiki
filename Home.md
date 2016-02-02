@@ -2,6 +2,6 @@ Welcome to the jqueue wiki!
 
 - Import Library
 
-`javascrip 
+```javascrip 
     var jqueue = require('jqueue');
-`
+```
