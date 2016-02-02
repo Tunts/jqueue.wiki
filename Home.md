@@ -14,9 +14,9 @@ Welcome to the jqueue wiki!
   var db = require('node-mysql');
     
   var conncetionInfo = {
-    host     : 'localhost',
-    user     : 'root',
-    password : 'root',
+    host     : 'set host here',
+    user     : 'set user here',
+    password : 'set password here',
     database : 'jqueue'
   };
 
