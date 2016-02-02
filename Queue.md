@@ -30,8 +30,18 @@ queue.put('my message data', 5, function(error){
 ```
 
 ```javascript
-// not delayed and priority 1 (higher than default 0)
+// 5 seconds delayed and priority 1 (higher than default 0)
 queue.put('my message data', 5, 1, function(error){
+  if(!error) {
+    console.log('success');
+  }
+});
+```
+
+```javascript
+// you need set delay if you want to set priority, if you do not want to delay message set delay to 0
+// not delayed and priority 1 (higher than default 0)
+queue.put('my message data', 0, 1, function(error){
   if(!error) {
     console.log('success');
   }
