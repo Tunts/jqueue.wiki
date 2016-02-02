@@ -7,7 +7,7 @@ Welcome to the jqueue wiki!
   var jqueue = require('jqueue');
 ```
 
-<h2> Init jqueue</h2>
+## Init jqueue
 - dependency: [node-mysql] (https://www.npmjs.com/package/node-mysql)
 
 **Important:** It's necessary call init before call any other method!
@@ -31,4 +31,13 @@ Welcome to the jqueue wiki!
 
 ## Use
 
-- parameters: queueName, volatile*, callback;
+*parameters:* queueName, volatile, callback;
+- queueName: (STRING) name of the queue to be used, if the queue did not exist it will be created (mandatory)
+- volatile: (BOOLEAN) if true the queue will storage in memory, default: false (optional)
+- callback (FUNCTION) is the callback function (mandatory)
+
+```javascript
+  jqueue.use('myqueue', function(error, queue) {
+    console.log('I am a queue object', queue);
+  });
+```
