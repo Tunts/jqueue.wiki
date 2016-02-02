@@ -11,6 +11,32 @@ Parameter: message, delay, priority, callback.
 - priority: (INT) priority of the message, default: 0 (optional);
 - callback (FUNCTION) the callback function (mandatory).
 
+```javascript
+// not delayed and priority default
+queue.put('my message data', function(error){
+  if(!error) {
+    console.log('success');
+  }
+});
+```
+
+```javascript
+// 5 seconds delayed and priority default
+queue.put('my message data', 5, function(error){
+  if(!error) {
+    console.log('success');
+  }
+});
+```
+
+```javascript
+// not delayed and priority 1 (higher than default 0)
+queue.put('my message data', 5, 1, function(error){
+  if(!error) {
+    console.log('success');
+  }
+});
+```
 ## Reserve
 
 ## Watch
