@@ -28,3 +28,7 @@ Welcome to the jqueue wiki!
     console.log('I am alive!');
   });
 ```
+
+## Use
+
+- parameters: queueName, volatile*, callback;
