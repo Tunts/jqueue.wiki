@@ -8,7 +8,7 @@ Welcome to the jqueue wiki!
 ```
 
 <h2> Init jqueue</h2>
-- dependency: node-mysql
+- dependency: [node-mysql] (https://www.npmjs.com/package/node-mysql)
 ```javascript
   var jqueue = require('jqueue');
   var db = require('node-mysql');
