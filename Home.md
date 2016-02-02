@@ -32,9 +32,9 @@ Welcome to the jqueue wiki!
 ## Use
 
 **parameters:** queueName, volatile, callback;
-- queueName: (STRING) name of the queue to be used, if the queue does not exist it will be created (mandatory)
-- volatile: (BOOLEAN) if true the queue will stored in memory, default: false (optional)
-- callback (FUNCTION) is the callback function (mandatory)
+- queueName: (STRING) name of the queue to be used, if the queue does not exist it will be created (mandatory);
+- volatile: (BOOLEAN) if true the queue will stored in memory, default: false (optional);
+- callback (FUNCTION) is the callback function (mandatory).
 
 ```javascript
   // disk storage
