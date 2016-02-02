@@ -56,3 +56,7 @@ Welcome to the jqueue wiki!
     console.log('I am a queue object', queue);
   });
 ```
+
+## Callbacks standart
+
+The callbacks functions need to respect the callback standard (error, data). So, when you set a callback function, make sure that there at least an error parameter. Even if no error occurs, the error parameter needs to be set, but in this case, the error value will be null.
