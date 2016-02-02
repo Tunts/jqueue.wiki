@@ -1,15 +1,16 @@
 Welcome to the jqueue wiki!
 
-<h1>Getting Started</h1>
+# Getting Started
 
-<h2> Import module</h2>
+## Import module
 ```javascript
   var jqueue = require('jqueue');
 ```
 
 <h2> Init jqueue</h2>
 - dependency: [node-mysql] (https://www.npmjs.com/package/node-mysql)
-Important: It's necessary call init before call any other method!
+
+**Important:** It's necessary call init before call any other method!
 ```javascript
   var jqueue = require('jqueue');
   var db = require('node-mysql');
