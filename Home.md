@@ -9,6 +9,7 @@ Welcome to the jqueue wiki!
 
 <h2> Init jqueue</h2>
 - dependency: [node-mysql] (https://www.npmjs.com/package/node-mysql)
+Important: It's necessary call init before call any other method!
 ```javascript
   var jqueue = require('jqueue');
   var db = require('node-mysql');
