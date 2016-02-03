@@ -56,7 +56,7 @@ Parameter: intervalTime, callback.
 - callback (FUNCTION) the callback function (mandatory).
 
 ```javascript
-// default time interval, if there is no message in queue, message will be undefined
+// default period, if there is no message in queue, message will be undefined
 queue.reserve(function(error, message) {
   if(!error && message) {
     console.log('I am a message object', message);
@@ -65,7 +65,7 @@ queue.reserve(function(error, message) {
 ```
 
 ```javascript
-// time interval of 0,5 second, if there is no message in queue, message will be undefined
+// period of 0,5 second, if there is no message in queue, message will be undefined
 queue.reserve(500, function(error, message) {
   if(!error && message) {
     console.log('I am a message object', message);
