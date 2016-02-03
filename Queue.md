@@ -5,7 +5,7 @@
 
 ## Put
 
-Parameter: message, delay, priority, callback.
+Parameters: message, delay, priority, callback.
 - message: (STRING) the message data (mandatory);
 - delay: (INT) delay in seconds, default: 0 (optional);
 - priority: (INT) priority of the message, default: 0 (optional);
@@ -51,7 +51,7 @@ queue.put('my message data', 0, 1, function(error, messageId){
 ```
 ## Reserve
 
-Parameter: intervalTime, callback.
+Parameters: intervalTime, callback.
 - timeToRun: (INT) time to process message in seconds, default: 5 seconds (optional);
 - callback (FUNCTION) the callback function (mandatory).
 
