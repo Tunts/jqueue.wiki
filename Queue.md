@@ -13,7 +13,7 @@ Parameters: message, delay, priority, callback.
 
 ```javascript
 // not delayed and priority default
-queue.put('my message data', function(error, messageId){
+queue.put('my message data', function(error, messageId) {
   if(!error) {
     console.log('success, message id = ' + messageId);
   }
@@ -22,7 +22,7 @@ queue.put('my message data', function(error, messageId){
 
 ```javascript
 // 5 seconds delayed and priority default
-queue.put('my message data', 5, function(error, messageId){
+queue.put('my message data', 5, function(error, messageId) {
   if(!error) {
     console.log('success, message id = ' + messageId);
   }
@@ -31,7 +31,7 @@ queue.put('my message data', 5, function(error, messageId){
 
 ```javascript
 // 5 seconds delayed and priority 1 (higher than default 0)
-queue.put('my message data', 5, 1, function(error, messageId){
+queue.put('my message data', 5, 1, function(error, messageId) {
   if(!error) {
     console.log('success, message id = ' + messageId);
   }
@@ -43,7 +43,7 @@ queue.put('my message data', 5, 1, function(error, messageId){
 // if you do not want to delay message set delay to 0
 
 // not delayed and priority 1 (higher than default 0)
-queue.put('my message data', 0, 1, function(error, messageId){
+queue.put('my message data', 0, 1, function(error, messageId) {
   if(!error) {
     console.log('success, message id = ' + messageId);
   }
