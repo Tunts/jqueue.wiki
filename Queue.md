@@ -59,7 +59,7 @@ Parameter: intervalTime, callback.
 timeToRun is the minimum time that the message will be reserved. 
 
 ```javascript
-// default time to run
+// default time to run (5 seconds)
 queue.reserve(function(error, message) {
   if(!error && message) {
     console.log('I am a message object', message);
