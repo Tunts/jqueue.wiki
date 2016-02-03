@@ -55,7 +55,7 @@ Parameter: intervalTime, callback.
 - timeToRun: (INT) time to process message in seconds, default: 5 seconds (optional);
 - callback (FUNCTION) the callback function (mandatory).
 
-**Important:** If there is no message in queue, the message object in callbeck will be undefined.
+**Important:** If there is no message in queue, the message object in callback will be undefined.
 timeToRun is the minimum time that the message will be reserved. 
 
 ```javascript
