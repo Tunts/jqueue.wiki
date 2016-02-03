@@ -7,5 +7,5 @@
 - getDelay(): will return the delay of the message, if it not have inserted into a queue;
 - getPriority(): will return the priority of the message;
 - getDateTime(): will return the Date of the message was ready;
-- getTImeToRUN(): ...
+- getTImeToRun(): ...
 - getQueueName(): will return the name of the queue.
