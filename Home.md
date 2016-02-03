@@ -4,7 +4,7 @@ Welcome to the jqueue wiki!
 
 ## Import module
 ```javascript
-  var jqueue = require('jqueue');
+  var jqueueClient = require('jqueue');
 ```
 
 ## Init jqueue
