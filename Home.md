@@ -24,8 +24,10 @@ Welcome to the jqueue wiki!
 
   var dataSource = new db.DB(conncetionInfo);
 
-  jqueue.init(dataSource, function() {
-    console.log('I am alive!');
+  jqueue.init(dataSource, function(error) {
+    if(!error) {
+      console.log('I am alive!');
+    }
   });
 ```
 
