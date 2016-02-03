@@ -83,5 +83,36 @@ Parameters: intervalTime, callback.
 - intervalTime: (INT) period of check for new messages in milliseconds, default: 1000 (optional);
 - callback (FUNCTION) the callback function (mandatory).
 
+**Important:** If there is no message in queue, the message object in callback will be undefined.
+timeToRun is the minimum time that the message will be reserved. 
+
+```javascript
+// default time to run (5 seconds), default interval time (1000 milliseconds)
+queue.watch(function(error, message) {
+  if(!error && message) {
+    console.log('I am a message object', message);
+  }
+});
+```
+
+```javascript
+// time to run of 3 seconds, default interval time (1000 milliseconds)
+queue.watch(3, function(error, message) {
+  if(!error && message) {
+    console.log('I am a message object', message);
+  }
+});
+```
+
+```javascript
+// time to run of 3 seconds, interval time of 500 millisenconds
+
+// you need set timeToRun if you want to set intervalTime
+queue.watch(3, 500, function(error, message) {
+  if(!error && message) {
+    console.log('I am a message object', message);
+  }
+});
+```
 
 ## Kick
