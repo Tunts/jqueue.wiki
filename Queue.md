@@ -52,7 +52,7 @@ queue.put('my message data', 0, 1, function(error, messageId){
 ## Reserve
 
 Parameters: intervalTime, callback.
-- timeToRun: (INT) time to process message in seconds, default: 5 seconds (optional);
+- timeToRun: (INT) time to process message in seconds, default: 5 (optional);
 - callback (FUNCTION) the callback function (mandatory).
 
 **Important:** If there is no message in queue, the message object in callback will be undefined.
@@ -79,8 +79,8 @@ queue.reserve(3, function(error, message) {
 ## Watch
 
 Parameters: intervalTime, callback.
-- timeToRun: (INT) time to process message in seconds, default: 5 seconds (optional);
-- intervalTime: (INT) period of check for new messages in milliseconds, default: 1000ms (optional);
+- timeToRun: (INT) time to process message in seconds, default: 5 (optional);
+- intervalTime: (INT) period of check for new messages in milliseconds, default: 1000 (optional);
 - callback (FUNCTION) the callback function (mandatory).
 
 
