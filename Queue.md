@@ -52,11 +52,13 @@ queue.put('my message data', 0, 1, function(error, messageId){
 ## Reserve
 
 Parameter: intervalTime, callback.
-- intervalTime: (INT) period of check for new messages in milliseconds, default: 1000ms (optional);
+- timeToRun: (INT) time to process message in seconds, default: 5 seconds (optional);
 - callback (FUNCTION) the callback function (mandatory).
 
+**Important:** If there is no message in queue, the message object in callbeck will be undefined.
+
 ```javascript
-// default period, if there is no message in queue, message will be undefined
+// default time to run
 queue.reserve(function(error, message) {
   if(!error && message) {
     console.log('I am a message object', message);
@@ -65,8 +67,8 @@ queue.reserve(function(error, message) {
 ```
 
 ```javascript
-// period of 0,5 second, if there is no message in queue, message will be undefined
-queue.reserve(500, function(error, message) {
+// time to run of 3 seconds
+queue.reserve(3, function(error, message) {
   if(!error && message) {
     console.log('I am a message object', message);
   }
