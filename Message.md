@@ -12,6 +12,9 @@
 
 ## Release
 
+Parameters: delay, callback.
+- delay:
+
 ## Touch
 
 ## Delete
