@@ -12,7 +12,7 @@ Welcome to the jqueue wiki!
 
 **Important:** It's necessary call init before call any other method!
 ```javascript
-  var jqueue = require('jqueue');
+  var jqueueClient = require('jqueue');
   var db = require('node-mysql');
     
   var conncetionInfo = {
@@ -24,7 +24,9 @@ Welcome to the jqueue wiki!
 
   var dataSource = new db.DB(conncetionInfo);
 
-  jqueue.init(dataSource, function(error) {
+  var jqueue = new jqueueClient.Jqueue(dataSource);
+
+  jqueue.init(function(error) {
     if(!error) {
       console.log('I am alive!');
     }
