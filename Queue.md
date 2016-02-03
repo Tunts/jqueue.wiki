@@ -154,3 +154,26 @@ queue.kick(20, 3, function(error) {
 ```
 
 ## KickMessage
+
+Parameters: id, delay, callback.
+- id: (INT) id of the buried message (mandatory);
+- delay: (INT) delay in seconds, default: 0 (optional);
+- callback (FUNCTION) the callback function (mandatory).
+
+```javascript
+// id 123, not delayed
+queue.kick(123, function(error) {
+  if(!error) {
+    console.log('success');
+  }
+});
+```
+
+```javascript
+// id 123, 5 seconds delayed
+queue.kick(123, 5, function(error) {
+  if(!error) {
+    console.log('success');
+  }
+});
+```
