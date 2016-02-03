@@ -51,7 +51,7 @@ queue.put('my message data', 0, 1, function(error, messageId){
 ```
 ## Reserve
 
-Parameters: intervalTime, callback.
+Parameters: timeToRun, callback.
 - timeToRun: (INT) time to process message in seconds, default: 5 (optional);
 - callback (FUNCTION) the callback function (mandatory).
 
@@ -78,7 +78,7 @@ queue.reserve(3, function(error, message) {
 
 ## Watch
 
-Parameters: intervalTime, callback.
+Parameters: timeToRun, intervalTime, callback.
 - timeToRun: (INT) time to process message in seconds, default: 5 (optional);
 - intervalTime: (INT) period of check for new messages in milliseconds, default: 1000 (optional);
 - callback (FUNCTION) the callback function (mandatory).
@@ -116,3 +116,38 @@ queue.watch(3, 500, function(error, message) {
 ```
 
 ## Kick
+
+Parameters: max, delay, callback.
+- max: (INT) maximun number of buried messages to change to ready status (optional);
+- delay: (INT) delay in seconds, default: 0 (optional);
+- callback (FUNCTION) the callback function (mandatory).
+
+```javascript
+// if you do not set a max number, all buried messages will be kicked
+// max default (all), not delayed
+queue.kick(function(error) {
+  if(!error) {
+    console.log('success');
+  }
+});
+```
+
+```javascript
+// max of 20 messages, not delayed
+queue.kick(20, function(error) {
+  if(!error) {
+    console.log('success');
+  }
+});
+```
+
+```javascript
+// you need set max if you want to set delay
+
+// max of 20 messages, 3 seconds delayed
+queue.kick(20, 3, function(error) {
+  if(!error) {
+    console.log('success');
+  }
+});
+```
