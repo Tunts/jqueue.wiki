@@ -13,7 +13,27 @@
 ## Release
 
 Parameters: delay, callback.
-- delay:
+
+- delay: (INT) delay in seconds, default: 0 (optional);
+- callback (FUNCTION) the callback function (mandatory).
+
+```javascript
+// not delayed
+message.release(function(error){
+  if(!error) {
+    console.log('success');
+  }
+});
+```
+
+```javascript
+// 3 seconds delayed
+message.release(3, function(error){
+  if(!error) {
+    console.log('success');
+  }
+});
+```
 
 ## Touch
 
