@@ -162,7 +162,7 @@ Parameters: id, delay, callback.
 
 ```javascript
 // id 123, not delayed
-queue.kick(123, function(error) {
+queue.kickMessage(123, function(error) {
   if(!error) {
     console.log('success');
   }
@@ -171,7 +171,7 @@ queue.kick(123, function(error) {
 
 ```javascript
 // id 123, 5 seconds delayed
-queue.kick(123, 5, function(error) {
+queue.kickMessage(123, 5, function(error) {
   if(!error) {
     console.log('success');
   }
