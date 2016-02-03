@@ -78,4 +78,10 @@ queue.reserve(3, function(error, message) {
 
 ## Watch
 
+Parameters: intervalTime, callback.
+- timeToRun: (INT) time to process message in seconds, default: 5 seconds (optional);
+- intervalTime: (INT) period of check for new messages in milliseconds, default: 1000ms (optional);
+- callback (FUNCTION) the callback function (mandatory).
+
+
 ## Kick
