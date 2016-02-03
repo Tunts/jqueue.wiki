@@ -19,7 +19,7 @@ Parameters: delay, callback.
 
 ```javascript
 // not delayed
-message.release(function(error){
+message.release(function(error) {
   if(!error) {
     console.log('success');
   }
@@ -28,7 +28,7 @@ message.release(function(error){
 
 ```javascript
 // 3 seconds delayed
-message.release(3, function(error){
+message.release(3, function(error) {
   if(!error) {
     console.log('success');
   }
@@ -42,7 +42,7 @@ Parameters: callback.
 - callback (FUNCTION) the callback function (mandatory).
 
 ```javascript
-message.touch(function(error){
+message.touch(function(error) {
   if(!error) {
     console.log('success');
   }
@@ -56,7 +56,7 @@ Parameters: callback.
 - callback (FUNCTION) the callback function (mandatory).
 
 ```javascript
-message.delete(function(error){
+message.delete(function(error) {
   if(!error) {
     console.log('success');
   }
@@ -70,7 +70,7 @@ Parameters: callback.
 - callback (FUNCTION) the callback function (mandatory).
 
 ```javascript
-message.bury(function(error){
+message.bury(function(error) {
   if(!error) {
     console.log('success');
   }
