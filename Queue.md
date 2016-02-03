@@ -65,7 +65,7 @@ queue.reserve(function(error, message) {
 ```
 
 ```javascript
-// time interval of 0,5 seconds, if there is no message in queue, message will be undefined
+// time interval of 0,5 second, if there is no message in queue, message will be undefined
 queue.reserve(500, function(error, message) {
   if(!error && message) {
     console.log('I am a message object', message);
