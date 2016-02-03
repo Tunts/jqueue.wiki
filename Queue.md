@@ -57,6 +57,8 @@ Parameter: intervalTime, callback.
 
 **Important:** If there is no message in queue, the message object in callbeck will be undefined.
 
+timeToRun is the minimum time that the message will be reserved. 
+
 ```javascript
 // default time to run
 queue.reserve(function(error, message) {
