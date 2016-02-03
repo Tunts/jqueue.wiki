@@ -105,9 +105,9 @@ queue.watch(3, function(error, message) {
 ```
 
 ```javascript
-// time to run of 3 seconds, interval time of 500 millisenconds
-
 // you need set timeToRun if you want to set intervalTime
+
+// time to run of 3 seconds, interval time of 500 millisenconds
 queue.watch(3, 500, function(error, message) {
   if(!error && message) {
     console.log('I am a message object', message);
@@ -124,6 +124,7 @@ Parameters: max, delay, callback.
 
 ```javascript
 // if you do not set a max number, all buried messages will be kicked
+
 // max default (all), not delayed
 queue.kick(function(error) {
   if(!error) {
