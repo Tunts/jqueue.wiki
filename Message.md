@@ -11,3 +11,9 @@
 - getQueueName(): will return the name of the queue.
 
 ## Release
+
+## Touch
+
+## Delete
+
+## Bury
