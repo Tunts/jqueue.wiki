@@ -37,6 +37,42 @@ message.release(3, function(error){
 
 ## Touch
 
+Parameters: callback.
+
+- callback (FUNCTION) the callback function (mandatory).
+
+```javascript
+message.touch(function(error){
+  if(!error) {
+    console.log('success');
+  }
+});
+```
+
 ## Delete
 
+Parameters: callback.
+
+- callback (FUNCTION) the callback function (mandatory).
+
+```javascript
+message.delete(function(error){
+  if(!error) {
+    console.log('success');
+  }
+});
+```
+
 ## Bury
+
+Parameters: callback.
+
+- callback (FUNCTION) the callback function (mandatory).
+
+```javascript
+message.bury(function(error){
+  if(!error) {
+    console.log('success');
+  }
+});
+```
