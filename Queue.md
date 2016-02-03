@@ -152,3 +152,5 @@ queue.kick(20, 3, function(error) {
   }
 });
 ```
+
+## KickMessage
