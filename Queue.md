@@ -56,7 +56,7 @@ Parameters: timeToRun, callback.
 - callback (FUNCTION) the callback function (mandatory).
 
 **Important:** If there is no message in queue, the message object in callback will be undefined.
-timeToRun is the minimum time that the message will be reserved. 
+timeToRun is the time that the message will be reserved. 
 
 ```javascript
 // default time to run (5 seconds)
@@ -83,8 +83,7 @@ Parameters: timeToRun, intervalTime, callback.
 - intervalTime: (INT) period of check for new messages in milliseconds, default: 1000 (optional);
 - callback (FUNCTION) the callback function (mandatory).
 
-**Important:** If there is no message in queue, the message object in callback will be undefined.
-timeToRun is the minimum time that the message will be reserved. 
+**Important:** timeToRun is the time that the message will be reserved. 
 
 ```javascript
 // default time to run (5 seconds), default interval time (1000 milliseconds)
