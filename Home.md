@@ -43,21 +43,27 @@ Welcome to the jqueue wiki!
 ```javascript
   // disk storage
   jqueue.use('myqueue', function(error, queue) {
-    console.log('I am a queue object', queue);
+    if(!error) {
+      console.log('I am a queue object', queue);
+    }
   });
 ```
 
 ```javascript
   // disk storage
   jqueue.use('myqueue', false, function(error, queue) {
-    console.log('I am a queue object', queue);
+    if(!error) {
+      console.log('I am a queue object', queue);
+    }
   });
 ```
 
 ```javascript
   // memory storage
   jqueue.use('myqueue', true, function(error, queue) {
-    console.log('I am a queue object', queue);
+    if(!error) {
+      console.log('I am a queue object', queue);
+    }
   });
 ```
 
