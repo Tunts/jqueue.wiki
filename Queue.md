@@ -115,7 +115,7 @@ queue.watch(3, 500, function(error, message) {
 ```
 
 ```javascript
-\\ watch retuns a function that you can call for interrupt watch
+// watch retuns a function that you can call for interrupt watch
 var watcher = queue.watch(function(error, message) {
   if(!error && message) {
     console.log('I am a message object', message);
