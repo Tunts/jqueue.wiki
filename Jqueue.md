@@ -78,7 +78,7 @@ Welcome to the jqueue wiki!
 ```
 
 ```javascript
-  // if you want to set memory storage you need to set noCreate option
+  // if you want to set memory storage you need to set noCreate parameter
 
   // memory storage, queue will be created if it not exist
   jqueue.use('myqueue', true, true, function(error, queue) {
