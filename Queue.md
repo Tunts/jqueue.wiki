@@ -11,7 +11,7 @@ Parameters: message, delay, priority, callback.
 - priority: (INT) priority of the message, default: 0 (optional);
 - callback (FUNCTION) the callback function (mandatory).
 
-**Important:** message data needs to be less or equal 4096 bytes
+**Important:** message data needs to be less or equal 4096 bytes.
 
 ```javascript
 // not delayed and priority default
