@@ -83,7 +83,8 @@ Parameters: timeToRun, intervalTime, callback.
 - intervalTime: (INT) period of check for new messages in milliseconds, default: 1000 (optional);
 - callback (FUNCTION) the callback function (mandatory).
 
-**Important:** timeToRun is the time that the message will be reserved. 
+**Important:** timeToRun is the time that the message will be reserved.
+When a message is reserved the watching is stopped, so you need to call watch again if you want a new message
 
 ```javascript
 // default time to run (5 seconds), default interval time (1000 milliseconds)
@@ -115,7 +116,7 @@ queue.watch(3, 500, function(error, message) {
 ```
 
 ```javascript
-// watch retuns a function that you can call for interrupt watch
+// watch retuns a function that you can call to interrupt watch
 var watcher = queue.watch(function(error, message) {
   if(!error && message) {
     console.log('I am a message object', message);
