@@ -35,13 +35,14 @@ Welcome to the jqueue wiki!
 
 ## Use
 
-**parameters:** queueName, volatile, callback;
+**parameters:** queueName, noCreate, ephemeral, callback;
 - queueName: (STRING) name of the queue to be used, if the queue does not exist it will be created (mandatory);
-- volatile: (BOOLEAN) if true the queue will stored in memory, default: false (optional);
+- noCreate (BOOLEAN) if true the queue will not be created if it not exist (optional);
+- ephemeral: (BOOLEAN) if true the queue will stored in memory, default: false (optional);
 - callback (FUNCTION) is the callback function (mandatory).
 
 ```javascript
-  // disk storage
+  // disk storage, queue will be created if it not exist
   jqueue.use('myqueue', function(error, queue) {
     if(!error) {
       console.log('I am a queue object', queue);
@@ -50,7 +51,7 @@ Welcome to the jqueue wiki!
 ```
 
 ```javascript
-  // disk storage
+  // disk storage, queue will not be created if it not exist
   jqueue.use('myqueue', false, function(error, queue) {
     if(!error) {
       console.log('I am a queue object', queue);
@@ -59,8 +60,28 @@ Welcome to the jqueue wiki!
 ```
 
 ```javascript
-  // memory storage
+  // disk storage, queue will be created if it not exist
   jqueue.use('myqueue', true, function(error, queue) {
+    if(!error) {
+      console.log('I am a queue object', queue);
+    }
+  });
+```
+
+```javascript
+  // disk storage, queue will be created if it not exist
+  jqueue.use('myqueue', true, false, function(error, queue) {
+    if(!error) {
+      console.log('I am a queue object', queue);
+    }
+  });
+```
+
+```javascript
+  // if you want to set memory storage you need to set noCreate option
+
+  // memory storage, queue will be created if it not exist
+  jqueue.use('myqueue', true, true, function(error, queue) {
     if(!error) {
       console.log('I am a queue object', queue);
     }
