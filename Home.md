@@ -69,9 +69,11 @@ Welcome to the jqueue wiki!
 
 # Queue
 
-  [See Queue Object documentatio] (queue)
+  [See Queue Object documentation] (queue)
 
 # Message
+
+  [See Message Object documentation] (message)
 
 ## Callbacks standard 
 
