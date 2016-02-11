@@ -125,7 +125,7 @@ var watcher = queue.watch(function(error, message) {
   }
 });
 
-watcher(); // Stop watching
+watcher.cancel(); // Stop watching
 ```
 
 ## Kick
