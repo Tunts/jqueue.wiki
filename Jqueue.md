@@ -4,7 +4,7 @@ Welcome to the jqueue wiki!
 
 ## Import module
 ```javascript
-  var jqueueClient = require('jqueue');
+  var Jqueue = require('jqueue');
 ```
 
 ## Init jqueue
@@ -24,7 +24,7 @@ Welcome to the jqueue wiki!
 
   var dataSource = new db.DB(conncetionInfo);
 
-  var jqueue = new jqueueClient.Jqueue(dataSource);
+  var jqueue = new Jqueue(dataSource);
 
   jqueue.init(function(error) {
     if(!error) {
