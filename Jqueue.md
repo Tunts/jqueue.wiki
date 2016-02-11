@@ -12,7 +12,7 @@ Welcome to the jqueue wiki!
 
 **Important:** It's necessary call init before call any other method!
 ```javascript
-  var jqueueClient = require('jqueue');
+  var Jqueue = require('jqueue');
   var db = require('node-mysql');
     
   var conncetionInfo = {
