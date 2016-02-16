@@ -7,10 +7,9 @@ Welcome to the jqueue wiki!
   var Jqueue = require('jqueue');
 ```
 
-## Init jqueue
+## Create jqueue
 - dependency: [node-mysql] (https://www.npmjs.com/package/node-mysql)
 
-**Important:** It's necessary call init before call any other method!
 ```javascript
   var Jqueue = require('jqueue');
   var db = require('node-mysql');
@@ -25,12 +24,6 @@ Welcome to the jqueue wiki!
   var dataSource = new db.DB(conncetionInfo);
 
   var jqueue = new Jqueue(dataSource);
-
-  jqueue.init(function(error) {
-    if(!error) {
-      console.log('I am alive!');
-    }
-  });
 ```
 
 ## Use
