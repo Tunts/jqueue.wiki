@@ -9,6 +9,7 @@ Parameters: message, delay, priority, callback.
 - message: (STRING) the message data (mandatory);
 - delay: (INT) delay in seconds, default: 0 (optional);
 - priority: (INT) priority of the message, default: 0 (optional);
+- tag: (STRING) tag of the message, default: null (optional);
 - callback (FUNCTION) the callback function (mandatory).
 
 **Important:** Message data needs to be less or equal 4096 bytes.
@@ -41,6 +42,15 @@ queue.put('my message data', 5, 1, function(error, messageId) {
 ```
 
 ```javascript
+// 5 seconds delayed, priority 1 and tag 'testTag'
+queue.put('my message data', 5, 1, 'testTag', function(error, messageId) {
+  if(!error) {
+    console.log('success, message id = ' + messageId);
+  }
+});
+```
+
+```javascript
 // you need set delay if you want to set priority,
 // if you do not want to delay message set delay to 0
 
@@ -51,10 +61,24 @@ queue.put('my message data', 0, 1, function(error, messageId) {
   }
 });
 ```
+
+```javascript
+// you need set delay and priority if you want to set tag,
+// if you do not want to delay message set delay to 0
+// if you do not want to priority message set priority to 0
+
+// not delayed, no priority and tag 'testTag'
+queue.put('my message data', 0, 0, 'testTag', function(error, messageId) {
+  if(!error) {
+    console.log('success, message id = ' + messageId);
+  }
+});
+```
 ## Reserve
 
 Parameters: timeToRun, callback.
 - timeToRun: (INT) time to process message in seconds, default: 5 (optional);
+- tag: (STRING) tag of the message, default: null (optional);
 - callback (FUNCTION) the callback function (mandatory).
 
 **Important:** If there is no message in queue, the message object in callback will be undefined.
@@ -78,11 +102,33 @@ queue.reserve(3, function(error, message) {
 });
 ```
 
+```javascript
+// time to run of 3 seconds and tag 'testTag'
+queue.reserve(3, 'testTag', function(error, message) {
+  if(!error && message) {
+    console.log('I am a message object', message);
+  }
+});
+```
+
+```javascript
+// you have to set time to run to set tag
+// if you do not want time to run set time to run to 5
+
+// not set time to run and tag 'testTag'
+queue.reserve(5, 'testTag', function(error, message) {
+  if(!error && message) {
+    console.log('I am a message object', message);
+  }
+});
+```
+
 ## Watch
 
 Parameters: timeToRun, intervalTime, callback.
 - timeToRun: (INT) time to process message in seconds, default: 5 (optional);
 - intervalTime: (INT) period of check for new messages in milliseconds, default: 1000 (optional);
+- tag: (STRING) tag of the message, default: null (optional);
 - callback (FUNCTION) the callback function (mandatory).
 
 **Important:** timeToRun is the time that the message will be reserved.
@@ -111,6 +157,17 @@ queue.watch(3, function(error, message) {
 
 // time to run of 3 seconds, interval time of 500 millisenconds
 queue.watch(3, 500, function(error, message) {
+  if(!error && message) {
+    console.log('I am a message object', message);
+  }
+});
+```
+
+```javascript
+// you need set timeToRun and intervalTime if you want to set tag
+
+// time to run of 3 seconds, interval time of 500 millisenconds and tag 'testTag'
+queue.watch(3, 500, 'testTag', function(error, message) {
   if(!error && message) {
     console.log('I am a message object', message);
   }
